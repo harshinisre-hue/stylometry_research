@@ -1,0 +1,14 @@
+﻿Metric,Human mean distance,AI mean distance,AI / human,Pattern correlation r,p
+Sentence length,0.775,0.591,0.763,0.715,0.0005
+Lexical entropy,1.01,0.812,0.804,0.856,0.0005
+Word length,0.795,0.728,0.915,0.757,0.0005
+Punctuation,0.732,0.554,0.756,0.714,0.0005
+Frequent words,0.52,0.537,1.03,0.833,0.0005
+Character 2-grams,0.58,0.625,1.08,0.761,0.0005
+Character 3-grams,0.583,0.618,1.06,0.846,0.0005
+Character 4-grams,0.587,0.592,1.01,0.835,0.0005
+Character 5-grams,0.561,0.574,1.02,0.788,0.0005
+POS 2-grams,0.587,0.561,0.956,0.782,0.0005
+POS 3-grams,0.564,0.557,0.988,0.685,0.0005
+POS 4-grams,0.508,0.545,1.07,0.737,0.0005
+POS 5-grams,0.454,0.538,1.19,0.772,0.0005
